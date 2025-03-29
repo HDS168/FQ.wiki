@@ -149,58 +149,58 @@ www.pacopacomama.com ✔
 packages.adoptium.net ✔
 haven1.tokensoft.io ✔
 
-time.cloudflare.com
-shopify.com
-ip.sb
-japan.com
-russia.com
-skk.moe
-www.visa.com
-www.visa.com.sg
-www.visa.com.hk
-www.visa.com.tw
-www.visa.co.jp
-www.visakorea.com
-www.gco.gov.qa
-www.gov.se
-www.gov.ua
-www.digitalocean.com
-www.shopify.com
-www.whoer.net
-www.whatismyip.com
-www.ipget.net
-www.hugedomains.com
-www.udacity.com
-www.okcupid.com
-www.glassdoor.com
-www.udemy.com
-www.baipiao.eu.org
-cdn.anycast.eu.org
-cdn-all.xn--b6gac.eu.org
-cdn-b100.xn--b6gac.eu.org
-xn--b6gac.eu.org
-edgetunnel.anycast.eu.org
-alejandracaiccedo.com
-nc.gocada.co
-log.bpminecraft.com
-www.boba88slot.com
-gur.gov.ua
-www.zsu.gov.ua
-www.iakeys.com
-edtunnel-dgp.pages.dev
-www.d-555.com
-fbi.gov
+time.cloudflare.com ✔
+shopify.com ✔
+ip.sb ✔
+japan.com ✔
+russia.com ✔
+skk.moe ✔
+www.visa.com ✔
+www.visa.com.sg ✔
+www.visa.com.hk ✔
+www.visa.com.tw ✔
+www.visa.co.jp ✔
+www.visakorea.com ✔
+www.gco.gov.qa ✔
+www.gov.se ✔
+www.gov.ua ✔
+www.digitalocean.com ✔
+www.shopify.com ✔
+www.whoer.net ✔
+www.whatismyip.com ✔
+www.ipget.net ✔
+www.hugedomains.com ✔
+www.udacity.com ✔
+www.okcupid.com ✔
+www.glassdoor.com ✔
+www.udemy.com ✔
+www.baipiao.eu.org ✔
+cdn.anycast.eu.org ✔
+cdn-all.xn--b6gac.eu.org ✔
+cdn-b100.xn--b6gac.eu.org ✔
+xn--b6gac.eu.org ✔
+edgetunnel.anycast.eu.org ✔
+alejandracaiccedo.com ✔
+nc.gocada.co ✔
+log.bpminecraft.com ✔
+www.boba88slot.com ✔
+gur.gov.ua ✔
+www.zsu.gov.ua ✔
+www.iakeys.com ✔
+edtunnel-dgp.pages.dev ✔
+www.d-555.com ✔
+fbi.gov ✔
 
-netlify-cname.xingpingcn.top
-vercel.001315.xyz
-vercel-cname.xingpingcn.top
-cnamefuckxxs.yuchen.icu
-cdn.2020111.xyz
-cf-cname.xingpingcn.top
-cfcdn.v6.rocks
-aliyun.2096.us.kg
-cf.090227.xyz
-cloudflare.182682.xyz
+netlify-cname.xingpingcn.top ✔
+vercel.001315.xyz ✔
+vercel-cname.xingpingcn.top ✔
+cnamefuckxxs.yuchen.icu ✔
+cdn.2020111.xyz ✔
+cf-cname.xingpingcn.top ✔
+cfcdn.v6.rocks ✔
+aliyun.2096.us.kg ✔
+cf.090227.xyz ✔
+cloudflare.182682.xyz ✔
 
 --------------------
 较早前域名
@@ -230,3 +230,13 @@ CloudFlare中国大陆地区优选方案汇总
 
 
 --------------------
+
+
+
+
+
+
+
+
+
+
