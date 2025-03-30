@@ -1,7 +1,9 @@
 ---------------
 【cloudflare优选域名和IP】快速获取cf家的优选域名和IP
 
-youtube主页地址:https://m.youtube.com/watch?v=iB-tJlUH78g&pp=ygUI5LyY6YCJaXA%3D
+YT主页地址:https://m.youtube.com/watch?v=iB-tJlUH78g&pp=ygUI5LyY6YCJaXA%3D
+
+优选域名优选IP主页:https://github.com/beiye935/YouXuanIP?tab=readme-ov-file
 
 
 ---------------
