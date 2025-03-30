@@ -148,7 +148,6 @@ www.h5.com ✔
 www.pacopacomama.com ✔
 packages.adoptium.net ✔
 haven1.tokensoft.io ✔
-
 time.cloudflare.com ✔
 shopify.com ✔
 ip.sb ✔
@@ -190,7 +189,6 @@ www.iakeys.com ✔
 edtunnel-dgp.pages.dev ✔
 www.d-555.com ✔
 fbi.gov ✔
-
 netlify-cname.xingpingcn.top ✔
 vercel.001315.xyz ✔
 vercel-cname.xingpingcn.top ✔
@@ -201,6 +199,56 @@ cfcdn.v6.rocks ✔
 aliyun.2096.us.kg ✔
 cf.090227.xyz ✔
 cloudflare.182682.xyz ✔
+cfip.xxxxxxxx.tk#OTC提供维护官方优选 ✔
+bestcf.onecf.eu.org#Mingyu提供维护官方优选 ✔
+cf.zhetengsha.eu.org#小一提供维护官方优选 ✔
+yx.887141.xyz ✔
+cfip.1323123.xyz ✔
+cf.0sm.com ✔
+bestproxy.onecf.eu.org#Mingyu提供维护反代优选 ✘
+proxy.xxxxxxxx.tk#OTC提供维护反代优选 ✘
+ct.090227.xyz#电信官方优选 ✔
+cmcc.090227.xyz#移动官方优选 ✔
+162.159.130.123 
+104.19.152.139 
+198.41.212.3 
+104.16.47.29 
+104.17.229.251 
+104.16.42.62 
+162.159.140.74 
+162.159.138.158 
+162.159.136.186 
+162.159.128.190
+172.67.57.85#CM-Default
+141.101.113.210#CM-Default
+172.67.27.91#CM-Default
+172.67.141.112#CM-Default
+172.64.81.25#CM-Default
+172.67.238.230#CU-FRA
+172.67.76.99#CU-NRT
+172.64.69.228#CU-NRT
+172.67.13.21#CU-NRT
+198.41.208.81#CU-NRT
+172.67.223.126#CT-AMS
+172.67.155.200#CT-AMS
+104.19.65.32#CT-SJC
+104.18.2.158#CT-SJC
+104.19.42.136#CT-SJC
+104.18.27.173#CF-326.64MB/s 
+162.159.241.56#CF-305.56MB/s 
+104.19.65.231#CF-292.4MB/s 
+104.19.130.81#CF-32.32MB/s 
+162.159.253.152#CF-28.35MB/s 
+104.16.120.190#CF-27.91MB/s 
+104.21.231.143#CF-18.64MB/s 
+104.19.254.159#CF-15.38MB/s 
+104.19.130.233#CF-14.28MB/s 
+162.159.246.108#CF-6.1MB/s
+129.151.225.228#FR 
+8.220.135.63#PH 
+8.220.135.231#PH 
+147.139.181.165#ID
+
 
 --------------------
 较早前域名
