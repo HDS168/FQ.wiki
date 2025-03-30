@@ -341,6 +341,8 @@ ZLVless在线订阅链接
 获取免费节点主页链接FQ:https://openproxylist.com/
 
 ---------------
+零度解说YT教程视频链接:https://m.youtube.com/watch?v=14zXDW23Tlw
+
 
 ---------------
 顺丰资源youtube
