@@ -228,21 +228,10 @@ warp://188.114.99.151:1018/?ifp=5-10
 订阅链接:https://9527521.xyz/pubconfig/OI9SJbs0opm1ZBPG
 
 
-
 --------------
 ZL小智分享250314(youtube每日更新)
 
 订阅链接:http://cc.xiaozhi77.com/202503/20250314bg4asezhi.txt
-
-
----------------
-长风分享youtube
-
-订阅链接:https://fs.v2rayse.com/share/20241012/w63qj6jvq0.txt
-
-
----------------
-♥资源分享师250310FQ(v2ray)https://m.youtube.com/watch?v=qaPxDKCR43M&pp=ygUS5pyA5by65YWN6LS557-75aKZ
 
 
 ---------------
@@ -252,7 +241,7 @@ ZL小智分享250314(youtube每日更新)
 
 
 ---------------
-★♥FQ科技_Web3每日更新youtube250323
+★♥FQYT科技_Web3每日更新youtube250323
 
 订阅链接:https://raw.githubusercontent.com/xinyex/ks/main/wl0316c.txt
 
@@ -271,10 +260,6 @@ ZL小智分享250314(youtube每日更新)
 订阅链接:https://chromegoclashwarp.marcol.top/
 
 
-
-
-
-
 ---------------
 ZLVless在线订阅链接
 
@@ -286,7 +271,9 @@ ZLVless在线订阅链接
 订阅链接:https://9527521.xyz/config/9z5olUJyisVjPuq3
 
 ---------------
-★♥ZL每日更新85LA-免费资源https://www.85la.com/
+★★★♥ZL85LA(每日节点更新 CF优选ip)
+
+免费资源主页::https://www.85la.com/
 
 订阅链接:https://www.85la.com/wp-content/uploads/2025/02/20250206518703NXT7.txt
 
@@ -298,9 +285,9 @@ ZLVless在线订阅链接
 
 
 ---------------
-★♥ZL变更日期https://www.cfmem.com/
+★♥FQ长风分享YT(每日更新)主页:https://m.youtube.com/@changfengshare/videos
 
-订阅链接:https://fs.v2rayse.com/share/20250305/0w5qq2fmxz.txt
+★♥ZL更新订阅链接页:https://www.cfmem.com/
 
 
 ---------------
@@ -308,16 +295,11 @@ ZLVless在线订阅链接
 
 订阅链接:https://dlink.host/1drv/aHR0cHM6Ly8xZHJ2Lm1zL3UvYy9jZDVmMDg0ZTUxNDhlMTc5L0VlRE9CMzFNd1dKTnZDSG1IbFJMS21FQmRTa1EtQXY5S1BKMGNxV1lZaDdVNnc_ZT1sb0x4V0E.jpg
 
-♥资源分享师250310FQ永久(v2ray)https://m.youtube.com/watch?v=qaPxDKCR43M&pp=ygUS5pyA5by65YWN6LS557-75aKZ
-
-订阅链接:
-
 
 ---------------
 ★♥FQ永久全网过滤筛选自动抓取节点池
 
 订阅链接:https://proxy.yugogo.xyz/clash/proxies?c=CN,HK,TW,VN,TH,MO,AT,IN,JP,NL,RU,SG,US,ID,LT,BE,NL,SE,CA&speed=15,30&type=ss,ssr,vmess,trojan
-
 
 ★♥FQ永久Free Proxies自动抓取节vmess点池
 
