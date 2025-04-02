@@ -1,4 +1,10 @@
 ---------------
+2025 最新！用 Cloudflare Pages 打造永久免费 VPN - 零成本科学上网
+
+主页链接:https://www.kekehub.com/2025/03/vpncf.html?m=1
+
+
+---------------
 【cloudflare优选域名和IP】快速获取cf家的优选域名和IP
 
 YT主页地址:https://m.youtube.com/watch?v=iB-tJlUH78g&pp=ygUI5LyY6YCJaXA%3D
