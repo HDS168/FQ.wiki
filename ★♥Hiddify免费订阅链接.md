@@ -12,6 +12,13 @@ YT主页地址:https://m.youtube.com/watch?v=iB-tJlUH78g&pp=ygUI5LyY6YCJaXA%3D
 优选域名优选IP主页:https://github.com/beiye935/YouXuanIP?tab=readme-ov-file
 
 
+
+---------------
+CloudFlare公共优选Cname域名地址
+
+主页链接:https://www.baota.me/post-411.html
+
+
 ---------------
 ★★★★★♥(精)FQ永久250326自适应订阅地址(主页https://floral-resonance-1831.ivyjsa3a.workers.dev/888888)
 
