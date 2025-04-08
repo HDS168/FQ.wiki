@@ -198,6 +198,14 @@ cfcdn.v6.rocks ✘
 aliyun.2096.us.kg ✘
 cf.090227.xyz ✔
 cloudflare.182682.xyz ✔
+cloudfront.182682.xyz ✘
+gcore.182682.xyz ✘
+fastly.182682.xyz ✘
+cachefly.182682.xyz ✘
+lightcdn.182682.xyz ✘
+vercel.182682.xyz ✘
+netlify.182682.xyz ✘
+hostinger.com ✔
 cfip.xxxxxxxx.tk#OTC提供维护官方优选 ✔
 bestcf.onecf.eu.org#Mingyu提供维护官方优选 ✔
 cf.zhetengsha.eu.org#小一提供维护官方优选 ✔
