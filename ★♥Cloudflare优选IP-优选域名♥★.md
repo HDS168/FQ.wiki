@@ -2,39 +2,39 @@
 pages.dev ✔
 store.epicgames.com ✔
 www.epicgames.com ✔
-visa.cn ✘
+visa.cn ✔
 www.fortnite.com ✔
-visa.com.tw ✘
+visa.com.tw ✔
 africa.visa.com ✔
 visa.com.sg ✘
-visaeurope.at ✘
+visaeurope.at ✔
 visa.com.mt ✘
 qa.visamiddleeast.com ✔
 time.is ✔
-wto.org ✘
+wto.org ✔
 icook.hk ✔
 icook.tw ✔
-visamiddleeast.com ✘
-visa.com.hk ✘
-visa.co.id ✘
+visamiddleeast.com ✔
+visa.com.hk ✔
+visa.co.id ✔
 visa.co.ke ✘
-visa.co.in ✘
+visa.co.in ✔
 visa.ca ✘
-visa.com.ai ✘
-caribbean.visa.com ✘
+visa.com.ai ✔
+caribbean.visa.com ✔
 portal.cloudflarepartners.com ✔
 support.cloudflarewarp.com ✔
 developers.cloudflare.com ✔
 ai.cloudflare.com ✔
 try.cloudflare.com ✔
-blog.cloudflare.com ✘
+blog.cloudflare.com ✔
 community.cloudflare.com ✔
 abuse.cloudflare.com ✔
 sso.cloudflare.dev ✔
 ns5.cloudflare.com ✔
-ns6.cloudflare.com ✘
+ns6.cloudflare.com ✔
 ns7.cloudflare.com ✔
-ns3.cloudflare.com ✘
+ns3.cloudflare.com ✔
 ns4.cloudflare.com ✔
 workers.cloudflare.com ✔
 radar.cloudflare.com ✘
@@ -153,10 +153,10 @@ ip.sb ✔
 japan.com ✔
 russia.com ✔
 skk.moe ✔
-www.visa.com ✘
+www.visa.com ✔
 www.visa.com.sg ✔
 www.visa.com.hk ✔
-www.visa.com.tw ✔
+www.visa.com.tw ✘
 www.visa.co.jp ✘
 www.visakorea.com ✔
 www.gco.gov.qa ✔
@@ -297,7 +297,7 @@ icook.com ✘
 huxley.ns.cloudflare.com ✔
 julio.ns.cloudflare.com ✔
 kyree.ns.cloudflare.com ✔
-lewis.ns.cloudflare.com ✘
+lewis.ns.cloudflare.com ✔
 moura.ns.cloudflare.com ✔
 nikon.ns.cloudflare.com ✔
 otto.ns.cloudflare.com ✔
@@ -373,7 +373,7 @@ polmb9.pages.dev ✔
 polme9.pages.dev ✔
 polmf10.pages.dev ✔
 polmd10.pages.dev ✔
-
+us10-07.852224.ggff.net ✔
 
 
 
