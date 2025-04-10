@@ -1,3 +1,12 @@
+-------APK--------
+NekoBoxForAndroid.apk主页链接:https://github.com/Matsuridayo/NekoBoxForAndroid/releases
+
+Karing.apk主页链接:https://github.com/KaringX/karing/releases/tag/v1.1.2.606
+
+hiddify.apk主页链接:https://github.com/hiddify/hiddify-next/releases
+
+ClashMetaForAndroid.apk主页链接:https://github.com/MetaCubeX/ClashMetaForAndroid/releases
+
 ---------------
 2025 最新！用 Cloudflare Pages 打造永久免费 VPN - 零成本科学上网
 
@@ -10,7 +19,6 @@
 YT主页地址:https://m.youtube.com/watch?v=iB-tJlUH78g&pp=ygUI5LyY6YCJaXA%3D
 
 优选域名优选IP主页:https://github.com/beiye935/YouXuanIP?tab=readme-ov-file
-
 
 
 ---------------
