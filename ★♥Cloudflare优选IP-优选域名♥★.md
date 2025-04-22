@@ -336,7 +336,7 @@ tasteatlas.com ✔
 pixiv.net ✘
 comicabc.com ✔
 c.xf.free.hr ✘
-yecaoyun.com ✔
+yecaoyun.com ✘
 zula.ir ✔
 
 polmf1.pages.dev ✔
@@ -374,18 +374,18 @@ polme9.pages.dev ✔
 polmf10.pages.dev ✔
 polmd10.pages.dev ✔
 us10-07.852224.ggff.net ✔
-sanjose05.852224.ggff.net ✔
+sanjose05.852224.ggff.net ✘
 cf.877771.xyz ✔
 cloudgetservice.mcloudservice.site ✔
-uS7-03.890624.XYZ ✔
-us10-09.852224.ggff.net ✔
-US7-07.890624.xyz ✔
-fk2-bash.890617.xyz ✔
+uS7-03.890624.XYZ ✘
+us10-09.852224.ggff.net ✘
+US7-07.890624.xyz ✘
+fk2-bash.890617.xyz ✘
 manager.onetwothree123.ir ✔
 www.speedtest.net ✔
 fbf248.de15-5483-d16b.sbs ✔
-uK802.890689.XYz ✔
-US7-01.890624.XyZ ✔
+uK802.890689.XYz ✘
+US7-01.890624.XyZ ✘
 www.xinjuc.com ✔
 us01.sh-cloudflare.sbs ✔
 support.zoom.us ✔
