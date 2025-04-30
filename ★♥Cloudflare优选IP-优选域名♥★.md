@@ -206,7 +206,7 @@ lightcdn.182682.xyz ✘
 vercel.182682.xyz ✘
 netlify.182682.xyz ✘
 hostinger.com ✔
-cfip.xxxxxxxx.tk#OTC提供维护官方优选 ✔
+cfip.xxxxxxxx.tk#OTC提供维护官方优选 ✘
 bestcf.onecf.eu.org#Mingyu提供维护官方优选 ✔
 cf.zhetengsha.eu.org#小一提供维护官方优选 ✔
 yx.887141.xyz ✔
@@ -390,7 +390,7 @@ www.xinjuc.com ✔
 us01.sh-cloudflare.sbs ✔
 support.zoom.us ✔
 us2vmess.rnmcnm.com ✔
-
+www.wn03.cc ✔
 
 
 
