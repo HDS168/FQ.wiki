@@ -2,9 +2,9 @@
 pages.dev ✔
 store.epicgames.com ✔
 www.epicgames.com ✔
-visa.cn ✔
+visa.cn ✘
 www.fortnite.com ✔
-visa.com.tw ✔
+visa.com.tw ✘
 africa.visa.com ✔
 visa.com.sg ✔
 visaeurope.at ✔
@@ -23,11 +23,11 @@ visa.ca ✔
 visa.com.ai ✔
 caribbean.visa.com ✔
 portal.cloudflarepartners.com ✔
-support.cloudflarewarp.com ✔
+support.cloudflarewarp.com ✘
 developers.cloudflare.com ✔
 ai.cloudflare.com ✔
 try.cloudflare.com ✔
-blog.cloudflare.com ✔
+blog.cloudflare.com ✘
 community.cloudflare.com ✔
 abuse.cloudflare.com ✔
 sso.cloudflare.dev ✔
@@ -349,7 +349,7 @@ polmd2.pages.dev ✔
 polmb2.pages.dev ✔
 polmd3.pages.dev ✔
 polma3.pages.dev ✔
-polme3.pages.dev ✔
+polme3.pages.dev ✘
 polmb3.pages.dev ✔
 polma4.pages.dev ✔
 polmd4.pages.dev ✔
@@ -391,6 +391,14 @@ us01.sh-cloudflare.sbs ✔
 support.zoom.us ✔
 us2vmess.rnmcnm.com ✔
 www.wn03.cc ✔
+ignacio.ns.cloudflare.com ✔
+bestcf.030101.xyz ✔
+
+
+
+
+
+
 
 
 
