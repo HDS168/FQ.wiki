@@ -181,7 +181,7 @@ edgetunnel.anycast.eu.org ✘
 alejandracaiccedo.com ✘
 nc.gocada.co ✘
 log.bpminecraft.com ✔
-www.boba88slot.com ✔
+www.boba88slot.com ✘
 gur.gov.ua ✔
 www.zsu.gov.ua ✔
 www.iakeys.com ✔
@@ -393,6 +393,9 @@ us2vmess.rnmcnm.com ✔
 www.wn03.cc ✔
 ignacio.ns.cloudflare.com ✔
 bestcf.030101.xyz ✔
+tgju.org ✔
+
+
 
 
 
