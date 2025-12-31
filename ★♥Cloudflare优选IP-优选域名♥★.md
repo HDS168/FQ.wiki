@@ -22,10 +22,13 @@ visa.co.in ✔
 visa.ca ✔
 visa.com.ai ✔
 caribbean.visa.com ✔
+cdn.204910.best ✔
 portal.cloudflarepartners.com ✔
 support.cloudflarewarp.com ✘
 developers.cloudflare.com ✔
+download.yunzhongzhuan.com ✔
 ai.cloudflare.com ✔
+ali.nonull.pp.ua ✔
 try.cloudflare.com ✔
 blog.cloudflare.com ✘
 community.cloudflare.com ✔
@@ -36,6 +39,7 @@ ns6.cloudflare.com ✔
 ns7.cloudflare.com ✔
 ns3.cloudflare.com ✔
 ns4.cloudflare.com ✔
+nrtcfdns.zone.id ✔
 workers.cloudflare.com ✔
 radar.cloudflare.com ✔
 support.cloudflare.com ✔
@@ -44,6 +48,7 @@ pages.cloudflare.com ✔
 ns.cloudflare.com ✔
 arena.lmsys.org ✔
 lmarena.ai ✔
+x.cf.090227.xyz ✔
 platform.dash.cloudflare.com ✔
 info.cloudflare.com ✔
 sparrow.cloudflare.com ✔
@@ -147,6 +152,7 @@ www.h5.com ✔
 www.pacopacomama.com ✔
 packages.adoptium.net ✔
 haven1.tokensoft.io ✔
+hj.xmm1993.top ✔
 time.cloudflare.com ✘
 shopify.com ✔
 ip.sb ✔
@@ -182,6 +188,7 @@ alejandracaiccedo.com ✘
 nc.gocada.co ✘
 log.bpminecraft.com ✔
 www.boba88slot.com ✘
+wangcai.24av.top ✔
 gur.gov.ua ✔
 www.zsu.gov.ua ✔
 www.iakeys.com ✔
@@ -194,6 +201,7 @@ vercel-cname.xingpingcn.top ✘
 cnamefuckxxs.yuchen.icu ✔
 cdn.2020111.xyz ✔
 cf-cname.xingpingcn.top ✔
+freeyx.cloudflare88.eu.org ✔
 cfcdn.v6.rocks ✘
 aliyun.2096.us.kg ✘
 cf.090227.xyz ✔
@@ -435,13 +443,3 @@ CloudFlare中国大陆地区优选方案汇总
 
 
 --------------------
-
-
-
-
-
-
-
-
-
-
